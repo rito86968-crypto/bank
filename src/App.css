@@ -1,0 +1,349 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  background: #F8FAFC;
+  color: #111827;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  /* wider right column to match reference layout */
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: 32px;
+  align-items: start;
+  padding: 40px 24px;
+  background: #F8FAFC;
+}
+
+.leftside {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 40px;
+  box-shadow: 0px 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+.rightside {
+  width: 100%;
+  /* pale panel background to match reference */
+  background: #F3F6F9;
+  border-radius: 32px;
+  padding: 32px;
+  box-shadow: 0px 24px 80px rgba(15, 23, 42, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  margin-bottom: 32px;
+}
+
+.logo {
+  width: 94px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #4B5563;
+  line-height: 1.75;
+}
+
+.name {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.names {
+  margin-top: 12px;
+  width: 100%;
+  padding: 18px 20px;
+  border-radius: 18px;
+  border: 1px solid #E5E7EA;
+  outline: none;
+  font-size: 1rem;
+  color: #111827;
+  background: #ffffff;
+}
+
+.paymentmetods {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.buttons {
+  margin-top: 12px;
+  margin-bottom: 16px;
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #E5E7EA;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  align-items: flex-start;
+}
+
+.buttons:hover {
+  transform: translateY(-2px);
+  border-color: #A78BFA;
+}
+
+.buttons.selected {
+  background: #F5F3FF;
+  border-color: #8B5CF6;
+}
+
+.buttons img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* icon box behind each payment icon to match reference */
+.iconBox {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #FBF8FF;
+  border: 1px solid rgba(139, 92, 246, 0.06);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.iconBox img {
+  width: 20px;
+  height: 20px;
+}
+
+.buttons h2 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.extraInfo {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.country,
+.postal {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 220px;
+}
+
+.name2 {
+  margin-top: 12px;
+  padding: 18px 20px;
+  border: 1px solid #E5E7EA;
+  border-radius: 18px;
+  outline: none;
+  background: #ffffff;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.buttons2 {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.cancel {
+  background-color: #F0F3F6;
+  border: none;
+  border-radius: 18px;
+  padding: 18px 24px;
+  font-weight: 700;
+  color: #111827;
+  min-width: 140px;
+  cursor: pointer;
+}
+
+.subscribe {
+  background-color: #5425AF;
+  border: none;
+  border-radius: 18px;
+  padding: 18px 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+  flex: 1;
+  cursor: pointer;
+}
+
+.planPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* inner white card for plan options to match the reference */
+.planPanel {
+  background: #FFFFFF;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid #E5E7EA;
+}
+
+.planTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.planOption {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid #E5E7EA;
+  background: #ffffff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.planOption.selected {
+  border-color: #8B5CF6;
+  background: #F5F3FF;
+}
+
+.planOption .radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #8B5CF6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.planOption .radio::after {
+  content: "";
+  display: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+.planOption.selected .radio {
+  background: #8B5CF6;
+}
+
+.planOption.selected .radio::after {
+  display: block;
+}
+
+.planOption p {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.planOption span {
+  display: block;
+  margin-top: 4px;
+  color: #6B7280;
+}
+
+.totalPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 20px;
+  background: #F8FAFC;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.totalRow p {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.totalValue {
+  font-size: 1.25rem;
+}
+
+.notice {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+.decorBox {
+  flex: 1;
+  min-height: 260px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(181, 95, 255, 0.12) 100%);
+  border: 1px solid rgba(139, 92, 246, 0.18);
+  align-self: flex-end;
+}
+
+@media (max-width: 1024px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .leftside {
+    padding: 28px;
+  }
+
+  .paymentmetods {
+    flex-direction: column;
+  }
+
+  .extraInfo {
+    flex-direction: column;
+  }
+
+  .buttons2 {
+    flex-direction: column;
+  }
+
+  .cancel,
+  .subscribe {
+    width: 100%;
+  }
+}

@@ -1,0 +1,153 @@
+.page {
+  background-color: #FFFFFF;
+  display: flex;
+  max-width: 1280px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 24px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+}
+
+p {
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+  color: #4D5562;
+}
+
+h3 {
+  height: auto;
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+  color: #4D5562;
+}
+
+.log {
+  margin-bottom: 16px;
+}
+
+.title {
+  margin-bottom: 32px;
+}
+
+.leftside {
+  display: flex;
+  flex-direction: column;
+  margin: 40px 72px 0 72px;
+  width: 50%;
+}
+
+
+.name {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+
+.names {
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 10px;
+  outline: none;
+  border: #4D5562 solid 0.5px;
+}
+
+.paymentmetods {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.buttons {
+  margin-top: 12px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 16px;
+  gap: 8px;
+  width: 180px;
+  align-items: flex-start;
+  border: none;
+}
+
+
+.extraInfo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.country,
+.postal {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.name2 {
+  margin: 12px 0 28px 0;
+  padding: 26px;
+  border: none;
+  outline: none;
+  background-color: #ffffff;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #8A8F9A;
+  font-weight: 500;
+  border: #4D5562 solid 0.5px;
+}
+
+.buttons2 {
+  display: flex;
+  gap: 16px;
+}
+
+.cancel {
+  background-color: #F0F3F6;
+  border: none;
+  width: 10%;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+}
+
+.subscribe {
+  background-color: #5425AF;
+  border: none;
+  width: 90%;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-style: normal;
+  color: #FFFFFF;
+}
+
+.buttons img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
